@@ -1,0 +1,34 @@
+body{
+    font-family: 'Roboto', sans-serif;
+    background: linear-gradient(to bottom, rgb(1, 1, 155), rgb(0, 0, 0));
+    background-attachment: fixed;
+    color: rgb(255, 255, 246);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.title{
+    text-shadow: 2px 2px 4px #69b3f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.subtitle{
+    text-shadow: 2px 2px 3px #0080ff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.destaque{
+    display: flex;
+    align-items: center;
+    margin: 0 auto;
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+    text-align: justify;
+    width: 60%;
+}
